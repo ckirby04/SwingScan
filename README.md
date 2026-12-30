@@ -200,7 +200,10 @@ operating principles.
 
 ## Licensing and attribution
 
-- SwingScan is MIT licensed (see `pyproject.toml`).
+- SwingScan's own code is MIT licensed (see [`LICENSE`](LICENSE)). The
+  vendored SwingNet model file, its weights, and the GolfDB data are
+  **not** covered by it: they are CC BY-NC 4.0, so **the project as
+  distributed is for non-commercial use only**.
 - **MediaPipe** is Apache 2.0 (Google).
 - **SwingNet** (McNally et al., CVPR 2019 Workshops) is distributed
   under CC BY-NC 4.0 via the upstream
